@@ -4,9 +4,83 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GFG</title>
+    <title>StoreFlow Announcements</title>
 </head>
 <body>
-    <h1>Hello World this is my first web page.</h1>
+<!--
+  HOW TO EDIT: change only the text inside the cards below, then commit.
+  The <style> block is inside <body> on purpose, so the StoreFlow app
+  (which shows only the body) keeps the styling. Works in the app and in any browser.
+-->
+<style>
+  body { margin: 0; padding: 0; background: #0d2040; font-family: 'Segoe UI', Arial, sans-serif; color: #d0e4ff; }
+  .sf { max-width: 720px; margin: 0 auto; padding: 14px; }
+
+  .banner { padding: 22px 20px; border-radius: 12px; color: #ffffff;
+            background: #1b4fa3; background: linear-gradient(135deg, #1b4fa3 0%, #0f2f66 100%);
+            border: 1px solid #2f6fd0; }
+  .banner h1 { margin: 0 0 4px 0; font-size: 22px; color: #ffffff; }
+  .banner .date { font-size: 12px; color: #a9c8f5; }
+
+  .card { margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: #12305f;
+          border-left: 5px solid #4a90e2; }
+  .card h2 { margin: 0 0 8px 0; font-size: 15px; color: #8ab4f8; }
+  .card p  { margin: 0 0 6px 0; font-size: 13px; line-height: 1.5; color: #d0e4ff; }
+  .card ul { margin: 0; padding-left: 18px; }
+  .card li { font-size: 13px; line-height: 1.6; margin-bottom: 3px; }
+
+  .important { border-left-color: #f5a623; background: #3a2e12; }
+  .important h2 { color: #ffc766; }
+  .reminder  { border-left-color: #3ecf8e; }
+  .reminder h2 { color: #7fe3b5; }
+
+  .tag { display: inline-block; padding: 2px 8px; margin-right: 6px; border-radius: 10px;
+         font-size: 10px; font-weight: bold; text-transform: uppercase; color: #0d2040; background: #8ab4f8; }
+  .tag.warn { background: #ffc766; }
+  .tag.ok   { background: #7fe3b5; }
+
+  .footer { margin-top: 16px; padding-top: 10px; border-top: 1px solid #1e3a6e;
+            text-align: center; font-size: 11px; color: #7f9cc8; }
+</style>
+
+<div class="sf">
+
+    <div class="banner">
+        <h1>📢 Store Announcements</h1>
+        <div class="date">Updated: December 6, 2026</div>
+    </div>
+
+    <div class="card important">
+        <h2><span class="tag warn">Important</span>Holiday Shipping Deadlines</h2>
+        <p>Please remind customers of the last recommended shipping days for guaranteed delivery before the holidays.</p>
+        <ul>
+            <li>Ground: check the carrier calendar at the counter</li>
+            <li>Express services: send early to avoid delays</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2><span class="tag">This Week</span>Updates</h2>
+        <ul>
+            <li>New schedule is posted in the back office.</li>
+            <li>Mailbox renewals are due at the end of the month.</li>
+            <li>Keep the counter and packing area clean and organized.</li>
+        </ul>
+    </div>
+
+    <div class="card reminder">
+        <h2><span class="tag ok">Reminder</span>Daily Checklist</h2>
+        <ul>
+            <li>Close out the register and complete the end-of-day report.</li>
+            <li>Check the mailbox and package hold shelves.</li>
+            <li>Report any equipment problems to management.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        Posted by Management &bull; DURGA LLC
+    </div>
+
+</div>
 </body>
 </html>
